@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Vault</title>
+
+<style>
+body {
+    margin: 0;
+    background: #0e0e0e;
+    color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    padding: 60px 0;
+}
+
+h1 {
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+    color: #f5f5f5;
+}
+
+.track {
+    background: #181818;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    transition: 0.2s ease;
+}
+
+.track:hover {
+    background: #222;
+}
+
+.track-title {
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: #ddd;
+}
+
+audio {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.download {
+    font-size: 14px;
+    text-decoration: none;
+    color: #888;
+}
+
+.download:hover {
+    color: white;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    <h1>Music</h1>
+
+    <div class="track">
+        <div class="track-title">Song 1</div>
+        <audio controls>
+            <source src="music/song1.mp3" type="audio/mpeg">
+        </audio>
+        <a class="download" href="music/song1.mp3" download>Download</a>
+    </div>
+
+    <div class="track">
+        <div class="track-title">Song 2</div>
+        <audio controls>
+            <source src="music/song2.mp3" type="audio/mpeg">
+        </audio>
+        <a class="download" href="music/song2.mp3" download>Download</a>
+    </div>
+
+    <div class="track">
+        <div class="track-title">Song 3</div>
+        <audio controls>
+            <source src="music/song3.mp3" type="audio/mpeg">
+        </audio>
+        <a class="download" href="music/song3.mp3" download>Download</a>
+    </div>
+
+</div>
+</body>
+</html>
